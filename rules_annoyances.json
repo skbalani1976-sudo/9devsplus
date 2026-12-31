@@ -1,0 +1,17 @@
+[
+  { "id": 2001, "priority": 1, "action": { "type": "block" }, "condition": { "urlFilter": "||popads.net^", "resourceTypes": ["script", "image", "xmlhttprequest", "sub_frame", "main_frame", "other"] } },
+  { "id": 2002, "priority": 1, "action": { "type": "block" }, "condition": { "urlFilter": "||popcash.net^", "resourceTypes": ["script", "image", "xmlhttprequest", "sub_frame", "main_frame", "other"] } },
+  { "id": 2003, "priority": 1, "action": { "type": "block" }, "condition": { "urlFilter": "||propellerads.com^", "resourceTypes": ["script", "image", "xmlhttprequest", "sub_frame", "main_frame", "other"] } },
+  { "id": 2004, "priority": 1, "action": { "type": "block" }, "condition": { "urlFilter": "||exoclick.com^", "resourceTypes": ["script", "image", "xmlhttprequest", "sub_frame", "other"] } },
+  { "id": 2005, "priority": 1, "action": { "type": "block" }, "condition": { "urlFilter": "||juicyads.com^", "resourceTypes": ["script", "image", "xmlhttprequest", "sub_frame", "other"] } },
+  { "id": 2006, "priority": 1, "action": { "type": "block" }, "condition": { "urlFilter": "||trafficjunky.net^", "resourceTypes": ["script", "image", "xmlhttprequest", "sub_frame", "other"] } },
+  { "id": 2007, "priority": 1, "action": { "type": "block" }, "condition": { "urlFilter": "||adsterra.com^", "resourceTypes": ["script", "image", "xmlhttprequest", "sub_frame", "other"] } },
+  { "id": 2008, "priority": 1, "action": { "type": "block" }, "condition": { "urlFilter": "||coinhive.com^", "resourceTypes": ["script", "websocket", "other"] } },
+  { "id": 2009, "priority": 1, "action": { "type": "block" }, "condition": { "urlFilter": "||coin-hive.com^", "resourceTypes": ["script", "websocket", "other"] } },
+  { "id": 2010, "priority": 1, "action": { "type": "block" }, "condition": { "urlFilter": "||pushwoosh.com^", "resourceTypes": ["script", "xmlhttprequest"] } },
+  { "id": 2011, "priority": 1, "action": { "type": "block" }, "condition": { "urlFilter": "||onesignal.com^", "resourceTypes": ["script", "xmlhttprequest"] } },
+  { "id": 2012, "priority": 1, "action": { "type": "block" }, "condition": { "urlFilter": "||izooto.com^", "resourceTypes": ["script", "xmlhttprequest"] } },
+  { "id": 2013, "priority": 1, "action": { "type": "block" }, "condition": { "urlFilter": "||cookiebot.com^", "resourceTypes": ["script", "sub_frame"] } },
+  { "id": 2014, "priority": 1, "action": { "type": "block" }, "condition": { "urlFilter": "||cookielaw.org^", "resourceTypes": ["script", "xmlhttprequest"] } },
+  { "id": 2015, "priority": 1, "action": { "type": "block" }, "condition": { "urlFilter": "||onetrust.com^", "resourceTypes": ["script", "xmlhttprequest"] } }
+]
